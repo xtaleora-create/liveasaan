@@ -1,5 +1,5 @@
 # LiveAsaan Panel — apni live, apne haath se
-**Built: 2 Dec 2026 (new, for GenHacks — deadline 26 Dec 2026)**
+**Built: 2 Dec 2026 (new — FRONTIER//26 entry; loop + 12-hour auto-stop added 3 Dec 2026)**
 Idea (user's own, from her Instagram Live experience + a StreamPanel Pro
 screenshot she showed): small creators cannot go live from a PC / with a
 pre-made video without learning OBS or depending on someone else's panel.
@@ -27,5 +27,5 @@ Whatever the video's length — small or big — a live now runs for up to 12 ho
 ## Next
 1. Stream key used in the 2 Dec Private test: reset in YouTube Studio — DONE by user 2 Dec 2026.
 2. Keep the repo in sync after panel changes — this README + panel.py are the current copies: https://github.com/xtaleora-create/liveasaan
-3. Demo video (2-4 min) + GenHacks submission by ~24 Dec.
-Note: SLAY HACKS (7 Dec) requires clear AI use — this panel's core is not AI, so GenHacks is the honest target.
+3. Demo video (2-4 min) + FRONTIER//26 submission on 5 Dec 2026 (deadline ~12 Dec).
+Note: FRONTIER//26 is the target for this entry — GenHacks is students-only and the user is not a student, so it is not submitted there.
